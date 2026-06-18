@@ -1,0 +1,169 @@
+/* Layout adjustments for Banner Content */
+.cta-banner-wrap {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 40px;
+    background: #88455e; /* Your Brand Burgundy */
+    border-radius: 8px;
+}
+
+.cta-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(155, 74, 103, 0.85); /* Dark Burgundy overlay tint over background image */
+    z-index: 1;
+}
+
+.cta-flex-container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Left Column Styling */
+.cta-text-side {
+    flex: 1 1 50%;
+    color: #ffffff;
+}
+
+.cta-text-side .jumbo {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.cta-contact-details p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-contact-details a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Social Badges */
+/* Social Badges Container */
+.cta-social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Base Button Style */
+.cta-social-icons .social-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    color: #ffffff !important; /* Icon color white */
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1rem; /* Size thoda set kiya taake icon clear dikhe */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Brand Background Colors (Taake white icons visible hon) */
+.linkedin-btn {
+    background-color: #0077b5; /* LinkedIn Blue */
+}
+
+.instagram-btn {
+    background-color: #e1306c; /* Instagram Pink/Red */
+}
+
+/* Hover Effects (Optional but looks professional) */
+.cta-social-icons .social-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.linkedin-btn { background-color: #0077b5; }
+.instagram-btn { background-color: #e1306c; }
+
+/* Right Column Form Styling */
+.cta-form-side {
+    flex: 1 1 40%;
+    min-width: 300px;
+}
+
+.cta-form-side .form-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.form-row-split {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-row-split .cta-input-field {
+    flex: 1;
+}
+
+/* Fields Treatment matching image_e0794c */
+.cta-input-field, .cta-textarea-field {
+    width: 100%;
+    background: #eaeaea;
+    border: none;
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    color: #222222;
+    border-radius: 2px;
+}
+
+.cta-textarea-field {
+    resize: none;
+}
+
+.cta-input-field::placeholder, .cta-textarea-field::placeholder {
+    color: #555555;
+}
+
+/* Border Outline Button Style */
+.form-submit-wrap {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.btn-cta-submit {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cta-submit:hover {
+    background: #ffffff;
+    color: #581830;
+}
+
+/* Responsive Breakpoint */
+@media (max-width: 991px) {
+    .cta-flex-container {
+        flex-direction: column;
+    }
+    .cta-text-side, .cta-form-side {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+}

@@ -1,0 +1,25 @@
+.footer-info-row{
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.footer-contact-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-contact-links a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+@media (max-width: 768px){
+    .footer-info-row{
+        flex-direction: column;
+        gap: 25px;
+    }
+}

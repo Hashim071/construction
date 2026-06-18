@@ -1,0 +1,53 @@
+/* Sector Slider Cards Custom Styling */
+.sector-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  text-align: center;
+  border-radius: 12px;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Subtle hover effect for premium feel */
+.sector-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.sector-card .icon-wrap {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sector-card .icon-wrap svg {
+  fill: #581830; /* Theme Burgundy Color */
+  transition: fill 0.3s ease;
+}
+
+.sector-card:hover .icon-wrap svg {
+  fill: #72203f; /* Hover par icon thoda bright hoga */
+}
+
+.sector-card .card-title {
+  color: #222222;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.sector-card .card-desc {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 90%;
+  margin: 0 auto;
+}

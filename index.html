@@ -1,0 +1,1200 @@
+<!doctype html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+
+<head>
+
+    <meta name="google-site-verification" content="mHeEan4dKv08KyXU-9v6j0KC5Fowtiwn9ZUoFriqNL4" />
+    <meta charset="UTF-8">
+    <script>
+        var gform;
+        gform || (document.addEventListener("gform_main_scripts_loaded", function () {
+            gform.scriptsLoaded = !0
+        }), document.addEventListener("gform/theme/scripts_loaded", function () {
+            gform.themeScriptsLoaded = !0
+        }), window.addEventListener("DOMContentLoaded", function () {
+            gform.domLoaded = !0
+        }), gform = {
+            domLoaded: !1,
+            scriptsLoaded: !1,
+            themeScriptsLoaded: !1,
+            isFormEditor: () => "function" == typeof InitializeEditor,
+            callIfLoaded: function (o) {
+                return !(!gform.domLoaded || !gform.scriptsLoaded || !gform.themeScriptsLoaded && !gform
+                    .isFormEditor() || (gform.isFormEditor() && console.warn(
+                        "The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."
+                    ), o(), 0))
+            },
+            initializeOnLoaded: function (o) {
+                gform.callIfLoaded(o) || (document.addEventListener("gform_main_scripts_loaded", () => {
+                    gform.scriptsLoaded = !0, gform.callIfLoaded(o)
+                }), document.addEventListener("gform/theme/scripts_loaded", () => {
+                    gform.themeScriptsLoaded = !0, gform.callIfLoaded(o)
+                }), window.addEventListener("DOMContentLoaded", () => {
+                    gform.domLoaded = !0, gform.callIfLoaded(o)
+                }))
+            },
+            hooks: {
+                action: {},
+                filter: {}
+            },
+            addAction: function (o, r, e, t) {
+                gform.addHook("action", o, r, e, t)
+            },
+            addFilter: function (o, r, e, t) {
+                gform.addHook("filter", o, r, e, t)
+            },
+            doAction: function (o) {
+                gform.doHook("action", o, arguments)
+            },
+            applyFilters: function (o) {
+                return gform.doHook("filter", o, arguments)
+            },
+            removeAction: function (o, r) {
+                gform.removeHook("action", o, r)
+            },
+            removeFilter: function (o, r, e) {
+                gform.removeHook("filter", o, r, e)
+            },
+            addHook: function (o, r, e, t, n) {
+                null == gform.hooks[o][r] && (gform.hooks[o][r] = []);
+                var d = gform.hooks[o][r];
+                null == n && (n = r + "_" + d.length), gform.hooks[o][r].push({
+                    tag: n,
+                    callable: e,
+                    priority: t = null == t ? 10 : t
+                })
+            },
+            doHook: function (r, o, e) {
+                var t;
+                if (e = Array.prototype.slice.call(e, 1), null != gform.hooks[r][o] && ((o = gform.hooks[r][
+                        o
+                    ]).sort(function (o, r) {
+                        return o.priority - r.priority
+                    }), o.forEach(function (o) {
+                        "function" != typeof (t = o.callable) && (t = window[t]), "action" == r ? t
+                            .apply(null, e) : e[0] = t.apply(null, e)
+                    })), "filter" == r) return e[0]
+            },
+            removeHook: function (o, r, t, n) {
+                var e;
+                null != gform.hooks[o][r] && (e = (e = gform.hooks[o][r]).filter(function (o, r, e) {
+                    return !!(null != n && n != o.tag || null != t && t != o.priority)
+                }), gform.hooks[o][r] = e)
+            }
+        });
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="https://gmpg.org/xfn/11">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+
+    <!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+    <title>Northface Construction | Minnesota&#039;s Go-To Roofing Company</title>
+    <link rel="preload" data-rocket-preload as="image"
+        href="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/hero-slant-white.svg"
+        fetchpriority="high">
+    <meta name="description"
+        content="Looking for a reliable roofing company in Minnesota? Northface Construction is here to help! Get started on your new roof today. Click Here!" />
+    <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://northfaceconstruction.com/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Northface Construction | Minnesota&#039;s Go-To Roofing Company" />
+    <meta property="og:description"
+        content="Looking for a reliable roofing company in Minnesota? Northface Construction is here to help! Get started on your new roof today. Click Here!" />
+    <meta property="og:url" content="https://northfaceconstruction.com/" />
+    <meta property="og:site_name" content="Northface Construction" />
+    <meta property="og:updated_time" content="2025-12-17T11:50:32-05:00" />
+    <meta property="og:image"
+        content="https://northfaceconstruction.com/wp-content/uploads/2024/06/Open-Graph-Image.png" />
+    <meta property="og:image:secure_url"
+        content="https://northfaceconstruction.com/wp-content/uploads/2024/06/Open-Graph-Image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="minnesota roofing company" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Northface Construction | Minnesota&#039;s Go-To Roofing Company" />
+    <meta name="twitter:description"
+        content="Looking for a reliable roofing company in Minnesota? Northface Construction is here to help! Get started on your new roof today. Click Here!" />
+    <meta name="twitter:image"
+        content="https://northfaceconstruction.com/wp-content/uploads/2024/06/Open-Graph-Image.png" />
+    <meta name="twitter:label1" content="Written by" />
+    <meta name="twitter:data1" content="Northface Construction" />
+    <meta name="twitter:label2" content="Time to read" />
+    <meta name="twitter:data2" content="Less than a minute" />
+    <script type="application/ld+json" class="rank-math-schema-pro">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "Place",
+                "@id": "https://northfaceconstruction.com/#place",
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "45.31989240051378",
+                    "longitude": " -93.6098396472902"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=45.31989240051378, -93.6098396472902",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "18332 Joplin St NW",
+                    "addressLocality": "Elk River",
+                    "addressRegion": "MN",
+                    "postalCode": "55330",
+                    "addressCountry": "US"
+                }
+            }, {
+                "@type": ["RoofingContractor", "Organization"],
+                "@id": "https://northfaceconstruction.com/#organization",
+                "name": "Northface Construction",
+                "url": "https://northfaceconstruction.com",
+                "email": "info@northfaceconstruction.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "18332 Joplin St NW",
+                    "addressLocality": "Elk River",
+                    "addressRegion": "MN",
+                    "postalCode": "55330",
+                    "addressCountry": "US"
+                },
+                "logo": {
+                    "@type": "ImageObject",
+                    "@id": "https://northfaceconstruction.com/#logo",
+                    "url": "https://northfaceconstruction.com/wp-content/uploads/2024/04/cropped-favicon.png",
+                    "contentUrl": "https://northfaceconstruction.com/wp-content/uploads/2024/04/cropped-favicon.png",
+                    "caption": "Northface Construction",
+                    "inLanguage": "en-US",
+                    "width": "512",
+                    "height": "512"
+                },
+                "priceRange": "$$$",
+                "openingHours": ["Monday,Tuesday,Wednesday,Thursday,Friday 08:00-18:00",
+                    "Saturday 09:00-17:00"
+                ],
+                "description": "The Northface Construction team consists of skilled craftsman, client oriented project consultants, visionary management and our rock solid local business partnerships. The goal of Northface Construction is to manage every project with the highest level of professionalism. Which is why we are always researching the newest processes, products and technology to deliver higher value at a competitive price to our clients. The teamwork culture is what enables us to provide smooth operations, competitive pricing, and complete projects on budget, on time, and above expectations.",
+                "legalName": "Northface Construction LLC",
+                "location": {
+                    "@id": "https://northfaceconstruction.com/#place"
+                },
+                "image": {
+                    "@id": "https://northfaceconstruction.com/#logo"
+                },
+                "telephone": "+1-763-433-2269"
+            }, {
+                "@type": "WebSite",
+                "@id": "https://northfaceconstruction.com/#website",
+                "url": "https://northfaceconstruction.com",
+                "name": "Northface Construction",
+                "publisher": {
+                    "@id": "https://northfaceconstruction.com/#organization"
+                },
+                "inLanguage": "en-US",
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": "https://northfaceconstruction.com/?s={search_term_string}",
+                    "query-input": "required name=search_term_string"
+                }
+            }, {
+                "@type": "ImageObject",
+                "@id": "https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-with-dog-brick-home.jpg",
+                "url": "https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-with-dog-brick-home.jpg",
+                "width": "2000",
+                "height": "2402",
+                "inLanguage": "en-US"
+            }, {
+                "@type": "WebPage",
+                "@id": "https://northfaceconstruction.com/#webpage",
+                "url": "https://northfaceconstruction.com/",
+                "name": "Northface Construction | Minnesota&#039;s Go-To Roofing Company",
+                "datePublished": "2022-02-17T17:09:53-05:00",
+                "dateModified": "2025-12-17T11:50:32-05:00",
+                "about": {
+                    "@id": "https://northfaceconstruction.com/#organization"
+                },
+                "isPartOf": {
+                    "@id": "https://northfaceconstruction.com/#website"
+                },
+                "primaryImageOfPage": {
+                    "@id": "https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-with-dog-brick-home.jpg"
+                },
+                "inLanguage": "en-US"
+            }]
+        }
+    </script>
+    <!-- /Rank Math WordPress SEO plugin -->
+
+    <link rel='dns-prefetch' href='//www.google.com' />
+
+    <link rel='stylesheet' id='wp-block-library-css'
+        href='https://northfaceconstruction.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4'
+        media='all' />
+
+    <link rel='stylesheet' id='novashare-css-css'
+        href='https://northfaceconstruction.com/wp-content/plugins/novashare/css/style.min.css?ver=1.6.4' media='all' />
+    <link rel='stylesheet' id='main-styles-css'
+        href='https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/css/main.min.css?ver=1781475679'
+        media='all' />
+    <link rel="https://api.w.org/" href="https://northfaceconstruction.com/wp-json/" />
+    <link rel="alternate" title="JSON" type="application/json"
+        href="https://northfaceconstruction.com/wp-json/wp/v2/pages/35" /><!-- Google Tag Manager -->
+
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/main2.css">
+    <link rel="stylesheet" href="assets/css/sectors.css">
+    <link rel="stylesheet" href="assets/css/partners.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <!-- Font Awesome CDN Link (Head tag ke andar lagayein) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+
+</head>
+
+<body class="home wp-singular page-template-default page page-id-35 wp-custom-logo wp-theme-northface-theme">
+    <div id="page" class="site">
+        <a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
+
+        <header id="masthead" class="site-header">
+            <div class="site-header__inner d-flex justify-content-between align-items-center">
+                <div class="site-header__inner__branding">
+                    <a href="https://northfaceconstruction.com/" class="custom-logo-link" rel="home"
+                        aria-current="page">
+                        <img src="assets/images/header/construct-logo.png" class="custom-logo"
+                            alt="Northface Construction" decoding="async" /></a> </div>
+                <!-- END .site-branding -->
+
+
+                <button class="menu-toggle d-lg-none" aria-controls="mobile-menu">
+                    <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/menu-burger.svg"
+                        alt="">
+                    Menu </button>
+
+
+
+                <div class="site-header__inner__nav d-none d-lg-flex align-items-center">
+                    <nav id="site-navigation" class="main-navigation d-none d-lg-block" aria-label="site naviation">
+                        <ul id="primary-menu" class="d-flex justify-content-between align-items-center">
+                            <li id="menu-item-11784"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11784"><a
+                                    href="https://northfaceconstruction.com/youtube/">Home</a></li>
+                            <li id="menu-item-11784"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11784"><a
+                                    href="https://northfaceconstruction.com/youtube/">About Us</a></li>
+                            <li id="menu-item-11784"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11784"><a
+                                    href="https://northfaceconstruction.com/youtube/">Sectors</a></li>
+                            <li id="menu-item-11784"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11784"><a
+                                    href="https://northfaceconstruction.com/youtube/">Projects</a></li>
+                            <li id="menu-item-1151"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1151"><a
+                                    href="https://northfaceconstruction.com/projects/">Design & turnkey solutions</a>
+                            </li>
+                            <li id="menu-item-1151"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1151"><a
+                                    href="https://northfaceconstruction.com/projects/">Blog</a></li>
+                            <li id="menu-item-103"
+                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-103"><a
+                                    href="https://northfaceconstruction.com/contact/">Contact</a></li>
+
+                        </ul>
+                    </nav><!-- END #site-navigation -->
+                </div> <!-- END .site-header__inner_nav -->
+                <div class="site-header__inner_cta">
+
+                    <a aria-label="Call Us" href="https://northfaceconstruction.com/contact/" target="_self"
+                        class="btn btn--gold btn--mast"><span>Let&#039;s Get Started</span></a>
+
+
+
+                </div>
+            </div> <!-- END .site-header__inner -->
+
+        </header><!-- END #masthead -->
+
+
+        <!-- Mobile handler is active to 'lg' breakpoint -->
+        <div id="mobile-handler" class="d-flex d-lg-none justify-content-between justify-content-md-end p-3">
+
+            <a class="btn btn--link-phonecall" aria-label="Call us" href="tel:763-433-2269" target="">
+                <i><img src="/wp-content/themes/northface-theme/inc/img/icon-phonecall-yellow.svg" alt="Call Us"></i>
+                <span>(763) 433-2269</span>
+            </a>
+
+            <a class="btn btn--gold btn--mast" aria-label="Call Us" href=""
+                target="_self"><span>Let&#039;s Get Started</span></a>
+
+        </div>
+
+        <!-- MBL NAVIGATION -->
+        <div id="mobile-navigation" class="responsive-navigation" aria-expanded="false">
+            <nav id="mobile-nav">
+                <div class="menu-panel">
+                    <ul id="menu-mobile-menu" class="menu-panel__nav">
+                        <li id="menu-item-75"
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-35 current_page_item menu-item-75">
+                            <a href="https://northfaceconstruction.com/" aria-current="page">Home</a></li>
+                        <li id="menu-item-7648"
+                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7648">
+                            <a href="#">Services</a>
+                            <ul class="sub-menu">
+                                <li id="menu-item-1027"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1027"><a
+                                        href="https://northfaceconstruction.com/roofing/">Residential Roofing</a></li>
+                                <li id="menu-item-7645"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7645"><a
+                                        href="https://northfaceconstruction.com/commercial-roofing/">Multi-Family
+                                        Roofing</a></li>
+                                <li id="menu-item-10078"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10078"><a
+                                        href="https://northfaceconstruction.com/roof-rejuvenation/">Roof
+                                        Rejuvenation</a></li>
+                                <li id="menu-item-10311"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10311"><a
+                                        href="https://northfaceconstruction.com/solar-shingles/">Solar Shingles</a></li>
+                                <li id="menu-item-7646"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7646"><a
+                                        href="https://northfaceconstruction.com/storm-damage-roof-repair/">Storm
+                                        Damage</a></li>
+                                <li id="menu-item-7644"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7644"><a
+                                        href="https://northfaceconstruction.com/siding/">Siding</a></li>
+                                <li id="menu-item-7643"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7643"><a
+                                        href="https://northfaceconstruction.com/gutters/">Gutters</a></li>
+                                <li id="menu-item-7647"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7647"><a
+                                        href="https://northfaceconstruction.com/window-installation/">Windows</a></li>
+                                <li id="menu-item-9400"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9400"><a
+                                        href="https://northfaceconstruction.com/ice-dam-removal/">Ice Dam Removal</a>
+                                </li>
+                                <li id="menu-item-9923"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9923"><a
+                                        href="https://northfaceconstruction.com/insulation/">Insulation</a></li>
+                                <li id="menu-item-11355"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11355"><a
+                                        href="https://northfaceconstruction.com/bosso-permanent-lighting/">Bosso
+                                        Permanent Lighting</a></li>
+                                <li id="menu-item-1028"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1028"><a
+                                        href="https://northfaceconstruction.com/services/">See All Services</a></li>
+                            </ul>
+                        </li>
+                        <li id="menu-item-7650"
+                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7650">
+                            <a href="#">About</a>
+                            <ul class="sub-menu">
+                                <li id="menu-item-1024"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1024"><a
+                                        href="https://northfaceconstruction.com/about/">Company Story</a></li>
+                                <li id="menu-item-7651"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7651"><a
+                                        href="https://northfaceconstruction.com/team/">Our Team</a></li>
+                                <li id="menu-item-7649"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7649"><a
+                                        href="https://northfaceconstruction.com/careers/">Careers</a></li>
+                                <li id="menu-item-1025"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1025"><a
+                                        href="https://northfaceconstruction.com/reviews/">Customer Reviews</a></li>
+                            </ul>
+                        </li>
+                        <li id="menu-item-79"
+                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-79">
+                            <a>Resources</a>
+                            <ul class="sub-menu">
+                                <li id="menu-item-7652"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7652"><a
+                                        href="https://northfaceconstruction.com/financing/">Financing</a></li>
+                                <li id="menu-item-1029"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1029"><a
+                                        href="https://northfaceconstruction.com/faq/">Frequently Asked Questions</a>
+                                </li>
+                                <li id="menu-item-7653"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7653"><a
+                                        href="https://northfaceconstruction.com/projects/">Project Gallery</a></li>
+                                <li id="menu-item-1030"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1030"><a
+                                        href="https://northfaceconstruction.com/blog/">Blog</a></li>
+                            </ul>
+                        </li>
+                        <li id="menu-item-102"
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-102"><a
+                                href="https://northfaceconstruction.com/contact/">Contact</a></li>
+                    </ul>
+                </div>
+            </nav><!-- END #mobile-navigation -->
+        </div>
+
+
+        <main id="primary" class="site-main">
+
+            <section class="hero hero--main" aria-label="page introduction">
+
+                <picture class="mobile-hero">
+                    <img src="https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-with-dog-brick-home-639x768.jpg"
+                        alt="">
+
+                </picture>
+
+                <div class="container ">
+                    <div class="row justify-content-lg-between">
+                        <div class="col-lg-6">
+                            <div class="hero-content">
+
+                                <header class="hero-header">
+                                    <!-- <h1 class="micro">5-Star Minnesota Contractors</h1> -->
+                                    <h3 class="jumbo">Concept to completion. <br>Your contractor <br> of choice.</h3>
+                                </header>
+
+                                <p>3P Construct delivers high-quality commercial construction projects across the UK.
+                                </p>
+
+
+                                <div class="hero-story-cta">
+                                    <a class="yt-video d-inline-flex align-items-center"
+                                        href="">
+
+
+                                        <picture>
+                                            <img src="https://northfaceconstruction.com/wp-content/uploads/2024/06/northface-team-core-values-e1717439818817.jpeg"
+                                                alt="Northface team in matching polos standing in front of a tree for a group photo" />
+                                        </picture>
+                                        <div class="button-text">
+                                            <span>Get to Know Northface</span>
+                                        </div>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5 pos-rel">
+                            <picture class="hero-main-img bg pos-abs">
+                                <img src="assets/images/hero/hero.PNG" alt="">
+
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!-- <img class="hero-blocks" src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/pattern-dots-blue.svg" alt=""> -->
+
+                <img fetchpriority="high" class="hero-slant"
+                    src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/hero-slant-white.svg"
+                    alt="">
+
+            </section>
+
+            <section id="two-col-35-2" class="two-col pt-md pb-def reversed">
+                <div class="container">
+
+                    <div class="row ">
+                        <div class="col-lg-6">
+                            <div class="tc-info">
+
+                                <header class="section-header">
+                                    <h2 class="micro">3P Construct delivers high-quality commercial construction
+                                        projects across the UK.</h2>
+                                    <h3 class="jumbo">What we do</h3>
+                                </header>
+                                <p>From design and planning through to completion, we provide a full turnkey service
+                                    that combines technical skill, creative thinking, and reliable project management.
+                                </p>
+                                <p>
+                                    As your primary commercial construction contractor, we work across education,
+                                    leisure, hospitality, retail, and commercial sectors, helping clients bring their
+                                    vision to life through well-planned, well-built spaces. Whether you need a complete
+                                    fit-out, refurbishment, or new build, our team has the experience and expertise to
+                                    deliver results that exceed expectations.
+                                </p>
+
+                                <p>Every project is approached with care, collaboration, and attention to detail. We
+                                    believe that great construction starts with clear communication, strong
+                                    relationships, and a shared commitment to quality.
+
+                                    Contact us to discuss your upcoming project today.</p>
+
+
+
+                                <div class="cta-link ">
+
+                                    <a href="" target=""
+                                        class="btn btn--ghost" aria-label="More about Get In Touch">
+                                        <span>Get In Touch</span>
+                                    </a>
+
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="tc-image">
+                                <picture>
+                                    <img width="1024" height="684" src="assets/images/hero/hero.PNG"
+                                        class="attachment-large size-large" alt="" decoding="async"
+                                        srcset="assets/images/hero/hero.PNG, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder-768x513.webp 768w, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder-1536x1025.webp 1536w, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder.webp 2048w"
+                                        sizes="(max-width: 1024px) 100vw, 1024px" /> </picture>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services-35-1" class="services pt-def pb-def layout2" aria-label="our recent projects">
+                <div class="container">
+                    <div class="section-top">
+                        <header class="section-header">
+                            <h2 class="micro">Our Latest Work</h2>
+                            <h3 class="jumbo">Design-to-Completion Expertise & Commitment to Quality</h3>
+                        </header>
+                    </div>
+
+                    <div class="row row--services g-4">
+
+                        <div class="col-md-4">
+                            <div class="card--service-blocks">
+                                <picture>
+                                    <img width="2560" height="1707" src="assets/images/hero/hero.PNG"
+                                        class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                                        alt="Calderdale College Project" decoding="async" fetchpriority="high" />
+                                    <div class="overlay-fade"></div>
+                                </picture>
+
+                                <div class="card-info">
+                                    <div>
+                                        <h3>Calderdale College</h3>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card--service-blocks">
+
+                                <picture>
+                                    <img width="2560" height="1674" src="assets/images/latest-work/champagne.PNG"
+                                        class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                                        alt="Champagne + Fromage Harrogate" decoding="async" />
+                                    <div class="overlay-fade"></div>
+                                </picture>
+
+                                <div class="card-info">
+                                    <div>
+                                        <h3>Champagne + Fromage (Harrogate)</h3>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card--service-blocks">
+                                <picture>
+                                    <img width="2160" height="1440" src="assets/images/latest-work/crystal.PNG"
+                                        class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                                        alt="Champagne + Fromage Crystal Palace" decoding="async" />
+                                    <div class="overlay-fade"></div>
+                                </picture>
+
+                                <div class="card-info">
+                                    <div>
+                                        <h3>Champagne + Fromage (Crystal Palace)</h3>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card--service-blocks">
+                                <picture>
+                                    <img width="1400" height="934" src="assets/images/latest-work/kapital.PNG"
+                                        class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                                        alt="Kapital Bar Sheffield" decoding="async" />
+                                    <div class="overlay-fade"></div>
+                                </picture>
+
+                                <div class="card-info">
+                                    <div>
+                                        <h3>Kapital</h3>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card--service-blocks">
+                                <picture>
+                                    <img width="1400" height="932" src="assets/images/latest-work/sports-club.PNG"
+                                        class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                                        alt="Queens Sports Club Halifax" decoding="async" />
+                                    <div class="overlay-fade"></div>
+                                </picture>
+
+                                <div class="card-info">
+                                    <div>
+                                        <h3>Queens Sports Club</h3>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <section data-wpr-lazyrender="1" id="feat-proj-35-5" class="feat-proj pt-lg pb-lg">
+                <div class="container">
+                    <div class="feat-proj-wrap row">
+
+                        <!-- Left Side: Sectors Slider Box -->
+                        <div class="col-lg-7">
+                            <div class="view-box">
+                                <div class="outter-slider">
+                                    <div class="feat-proj-slider">
+
+                                        <!-- Slide 1: Bars & Venues -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Cocktail/Bar Glass SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M21 2H3v2l8 9v7H6v2h12v-2h-5v-7l8-9V2zM7.43 4h9.14l-2.67 3H10.1L7.43 4zM12 11.23L9.56 8.5h4.88L12 11.23z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Bars & Venues</h3>
+                                                <p class="card-desc">Design-led fit-outs and refurbishments for
+                                                    hospitality spaces, delivered from concept to opening.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 2: Education -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Graduation Cap SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4l7 3.82 7-3.82v-4L12 17l-7-3.82z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Education</h3>
+                                                <p class="card-desc">Classroom refurbishments and specialist learning
+                                                    spaces, delivered efficiently and often during school holidays to
+                                                    reduce disruption.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 3: Leisure -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Dumbbell/Gym SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M20.5 11H19V5c0-.55-.45-1-1-1h-1c-.55 0-1 .45-1 1v6h-8V5c0-.55-.45-1-1-1H6c-.55 0-1 .45-1 1v6H3.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5H5v6c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-6h8v6c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-6h1.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Leisure</h3>
+                                                <p class="card-desc">Refurbishment and construction of gyms, sports
+                                                    clubs, and community leisure facilities built for daily use.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 4: Franchises -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Store/Franchise SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M20.16 4.71l-1.41-1.41L13 9.17l-5.75-5.75-1.41 1.41L11.59 10.6l-5.75 5.75 1.41 1.41L13 12.01l5.75 5.75 1.41-1.41-5.75-5.75z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Franchises</h3>
+                                                <p class="card-desc">Reliable fit-outs and rollouts for franchise and
+                                                    multi-site operators, delivered to brand standards.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 5: Office Space -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Building SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Office Space</h3>
+                                                <p class="card-desc">Cat A and Cat B fit outs, from base build works to
+                                                    fully fitted offices.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 6: Dilapidations -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Closure SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Dilapidations / Store Closures</h3>
+                                                <p class="card-desc">Efficient, compliant strip-outs and reinstatement
+                                                    works to meet lease requirements.</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Slide 7: Other Projects -->
+                                        <div class="proj-slider-box">
+                                            <div class="proj-slider-single sector-card">
+                                                <div class="icon-wrap">
+                                                    <!-- Helmet SVG -->
+                                                    <svg width="64" height="64" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M12 3c-4.97 0-9 4.03-9 9 0 .21.02.42.05.62C4.12 11.55 5.92 11 8 11c2.83 0 5.34 1.05 7.27 2.76.96-.5 2.06-.76 3.23-.76 1.34 0 2.58.34 3.66.94.2-.62.34-1.28.34-1.94 0-4.97-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6h12c0 3.31-2.69 6-6 6z" />
+                                                    </svg>
+                                                </div>
+                                                <h3 class="card-title">Other Projects</h3>
+                                                <p class="card-desc">Bespoke construction and refurbishment projects
+                                                    outside standard sectors, delivered with the same care and control.
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Info Box -->
+                        <div class="col-lg-5">
+                            <div class="feat-proj-info-box">
+                                <div class="feat-proj-info">
+                                    <header class="section-header">
+                                        <h2 class="micro">Specializations</h2>
+                                        <h3 class="jumbo">Sectors We Work In</h3>
+                                    </header>
+                                    <div class="proj-cta">
+                                        <div class="cta-link ">
+                                            <a href=""
+                                                class="btn btn--ghost-white" aria-label="View All Sectors">
+                                                <span>View All Sectors</span>
+                                            </a>
+                                        </div>
+                                        <div class="proj-control-wrap">
+                                            <button class="fp-prev" data-controls="prev">
+                                                <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/caret-left-white.svg"
+                                                    alt="Previous">
+                                            </button>
+                                            <button class="fp-next" data-controls="next">
+                                                <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/caret-right-white.svg"
+                                                    alt="Next">
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section id="company-promise-35-7" class="company-promise pt-def pb-def" aria-label="company promise">
+                <div class="container">
+                    <div class="cp-wrapper">
+
+
+                        <div class="cp-top">
+                            <h2 class="jumbo">Built with Grit. Driven by Community.</h2>
+                        </div>
+                        <div class="cp-slider">
+                            <div class="cp-slider-single"
+                                style="position: relative; width: 100%; height: 450px; background: #000; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+
+                                <video autoplay loop muted playsinline
+                                    style="width: 100%; height: 100%; object-fit: contain;">
+                                    <source src="assets/images/videos/champagne-fromage-video.webm" type="video/webm">
+                                </video>
+
+                                <div class="overlay-slider"></div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section data-wpr-lazyrender="1" id="partners-carousel-section" class="partners-section">
+                <div class="container-fluid">
+
+                    <div class="container mb-5 text-center">
+                        <header class="section-header">
+                            <h2 class="micro">Our Trusted Network</h2>
+                            <h3 class="jumbo">Partners & Clients We Work With</h3>
+                        </header>
+                    </div>
+
+                    <div class="partners-slider-wrapper">
+                        <div class="partners-slider-track">
+
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-14.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-15.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-16.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-38.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-39.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-40.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-42.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-43.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-44.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-45.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-46.png" alt="Partner Logo">
+                            </div>
+
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-14.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-15.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-16.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-38.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-39.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-40.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-42.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-43.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-44.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-45.png" alt="Partner Logo">
+                            </div>
+                            <div class="partner-logo-card"><img
+                                    src="assets/images/partners/3p-construct-website-photos-46.png" alt="Partner Logo">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cta-banner-35" class="cta-banner" aria-label="contact us today">
+                <div class="container mt-5">
+                    <div class="cta-banner-wrap">
+                        <picture class="pos-abs w-100 h-100 z-0 xy-tl">
+                            <img width="2000" height="1335"
+                                src="https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-cta-banner.webp"
+                                class="attachment-full size-full" alt="" decoding="async"
+                                srcset="https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-cta-banner.webp 2000w, https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-cta-banner-768x513.webp 768w, https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-cta-banner-1024x684.webp 1024w, https://northfaceconstruction.com/wp-content/uploads/2024/04/couple-cta-banner-1536x1025.webp 1536w"
+                                sizes="(max-width: 2000px) 100vw, 2000px" />
+                        </picture>
+                        <div class="cta-overlay"></div>
+
+                        <div class="cta-flex-container">
+
+                            <div class="cta-text-side">
+                                <header>
+                                    <h2 class="jumbo">Concept to completion.<br>Your contractor of choice.</h2>
+                                </header>
+                                <div class="cta-contact-details">
+                                    <p><strong>Phone:</strong> 0114 321 2700</p>
+                                    <p><strong>Email:</strong> <a
+                                            href="mailto:hello@3pconstruct.co.uk">hello@3pconstruct.co.uk</a></p>
+                                    <p><strong>Address:</strong> 3P Construct, Amberley Court, 101 Effingham Street,
+                                        Rotherham, S65 1BL</p>
+                                </div>
+                                <div class="cta-social-icons">
+                                    <a href="#" class="social-btn linkedin-btn" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-btn instagram-btn" aria-label="Instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="cta-form-side">
+                                <h3 class="form-title">Contact Us</h3>
+                                <form class="cta-form-element">
+                                    <div class="form-row-split">
+                                        <input type="text" class="cta-input-field" placeholder="Name" required>
+                                        <input type="email" class="cta-input-field" placeholder="Email Address"
+                                            required>
+                                    </div>
+                                    <div class="form-group">
+                                        <textarea class="cta-textarea-field" rows="4" placeholder="Message"
+                                            required></textarea>
+                                    </div>
+                                    <div class="form-submit-wrap">
+                                        <button type="submit" class="btn-cta-submit">Submit</button>
+                                    </div>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+        </main><!-- #main -->
+
+
+        <footer id="colophon" class="site-footer">
+
+            <img class="section-top-slant" src="/wp-content/themes/northface-theme/inc/img/top-slant-white.svg" alt="">
+
+            <div class="container">
+
+                <div class="d-flex row-footer">
+                    <div class="footer-location">
+                        <a href="/" class="footer-logo-link">
+                            <img class="footer-logo"
+                                src="https://northfaceconstruction.com/wp-content/uploads/2024/04/northface-logo-white-2.svg"
+                                alt="">
+                        </a>
+
+                        <div class="footer-info-row">
+
+                            <!-- Phone & Email -->
+                            <div class="footer-contact-links">
+                                <a aria-label="Call us" href="tel:763-433-2269">
+                                    <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
+                                        alt="">
+                                    0114 321 2700
+                                </a>
+
+                                <a aria-label="Email us" href="mailto:info@northfaceconstruction.com">
+                                    <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-mail-gold.svg"
+                                        alt="">
+                                    hello@3pconstruct.co.uk
+                                </a>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="bl-locations">
+                                <div class="bl-loc-cards">
+                                    <h3>Rotherham Office</h3>
+
+                                    <a href="https://maps.google.com/?q=3P+Construct,+Amberley+Court,+101+Effingham+Street,+Rotherham,+S65+1BL"
+                                        target="_blank" class="address-link">
+                                        3P Construct, Amberley Court,<br>
+                                        101 Effingham Street,<br>
+                                        Rotherham, S65 1BL
+                                    </a>
+
+                                    <div class="phone-wrap">
+                                        <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
+                                            alt="">
+                                        <a href="tel:01143212700">0114 321 2700</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="footer-menu">
+                        <div class="col-12 d-none d-md-block">
+                            <nav aria-label="footer navigation ">
+
+                                <ul id="menu-footer" class="footer-nav d-flex justify-content-start align-items-start">
+
+                                    <li id="menu-item-1273"
+                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1273">
+                                        <a href=""></a>
+
+
+                                        <ul class="sub-menu">
+                                            <li id="menu-item-6444"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6444">
+                                                <a href="">Home</a></li>
+                                            <li id="menu-item-1274"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274">
+                                                <a href="">About Us</a></li>
+                                            <li id="menu-item-1276"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1276">
+                                                <a href="">Sectors</a></li>
+                                        </ul>
+                                    </li>
+                                    <li id="menu-item-1275"
+                                        class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1275">
+                                        <a href="#"></a>
+                                        <ul class="sub-menu">
+                                            <li id="menu-item-1277"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1277">
+                                                <a href=""></a></li>
+                                            <li id="menu-item-6445"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6445">
+                                                <a href=""></a>
+                                            </li>
+                                            <li id="menu-item-82"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-82">
+                                                <a href=""></a></li>
+                                            <li id="menu-item-82"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-82">
+                                                <a href=""></a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li id="menu-item-687"
+                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-687">
+                                        <a href=""></a>
+                                        <ul class="sub-menu">
+                                            <li id="menu-item-689"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-689">
+                                                <a href="https://northfaceconstruction.com/roofing/">Projects
+                                                </a></li>
+
+                                            <li id="menu-item-10077"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10077">
+                                                <a href="https://northfaceconstruction.com/roof-rejuvenation/">Blog
+                                                </a></li>
+                                            <li id="menu-item-10312"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10312">
+                                                <a href="https://northfaceconstruction.com/solar-shingles/">
+                                                    Contact</a></li>
+
+                                        </ul>
+                                    </li>
+
+                                    <li id="menu-item-687"
+                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-687">
+                                        <a href=""></a>
+                                        <ul class="sub-menu">
+                                            <li id="menu-item-689"
+                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-689">
+                                                <a href="https://northfaceconstruction.com/roofing/">Design & Turnkey
+                                                    Solutions
+                                                </a></li>
+
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </nav>
+
+
+                        </div>
+
+                    </div>
+                </div> <!-- row -->
+
+            </div> <!-- container -->
+
+            <div class="footer-social">
+                <div class="container">
+
+                    <div class="footer-social-wrap">
+                        <p>Follow Us Online:</p>
+                        <div class="footer-icons-wrap">
+
+
+
+                            <a href="https://www.instagram.com/northface.construction/" target="_blank"><img
+                                    src="https://northfaceconstruction.com/wp-content/uploads/2024/04/footer-social-ig.svg"
+                                    alt="" /></a>
+
+                            <a href="https://www.linkedin.com/company/northfaceconstruction" target="_blank"><img
+                                    src="https://northfaceconstruction.com/wp-content/uploads/2024/04/footer-social-li.svg"
+                                    alt="" /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-copy">
+                <div class="container">
+                    <div class="footer-copy-wrap">
+                        <div class="footer-company">
+                            <p>Copyright &copy; &nbsp;2026&nbsp;3P Construction. All Rights Reserved.
+                            </p>
+                        </div>
+
+                        <div class="footer-seo">
+                            <a rel="nofollow" aria-label="About Hook Agency" target="_blank"
+                                href="https://tkdevs.com/" class="brand-attr">
+                                Site Design by tkdevs <img class="hook-brand"
+                                    src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/hook-icon-thick-logo-white.svg"
+                                    alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+    </div><!-- #page -->
+
+
+    <script src="https://northfaceconstruction.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js">
+    </script>
+    <script src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/js/responsive-nav.min.js"
+        defer="defer" type="text/javascript"></script>
+    <script
+        src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/js/vendors/tiny-slider.min.js?ver=1781475679"
+        defer="defer" type="text/javascript"></script>
+
+    <script src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/js/init.js?ver=1781475679"
+        defer="defer" type="text/javascript"></script>
+
+</body>
+
+</html>
