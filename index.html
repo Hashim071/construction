@@ -67,13 +67,13 @@
             doHook: function (r, o, e) {
                 var t;
                 if (e = Array.prototype.slice.call(e, 1), null != gform.hooks[r][o] && ((o = gform.hooks[r][
-                        o
-                    ]).sort(function (o, r) {
-                        return o.priority - r.priority
-                    }), o.forEach(function (o) {
-                        "function" != typeof (t = o.callable) && (t = window[t]), "action" == r ? t
-                            .apply(null, e) : e[0] = t.apply(null, e)
-                    })), "filter" == r) return e[0]
+                    o
+                ]).sort(function (o, r) {
+                    return o.priority - r.priority
+                }), o.forEach(function (o) {
+                    "function" != typeof (t = o.callable) && (t = window[t]), "action" == r ? t
+                        .apply(null, e) : e[0] = t.apply(null, e)
+                })), "filter" == r) return e[0]
             },
             removeHook: function (o, r, t, n) {
                 var e;
@@ -269,7 +269,8 @@
                     <a href="https://northfaceconstruction.com/" class="custom-logo-link" rel="home"
                         aria-current="page">
                         <img src="assets/images/header/construct-logo.png" class="custom-logo"
-                            alt="Northface Construction" decoding="async" /></a> </div>
+                            alt="Northface Construction" decoding="async" /></a>
+                </div>
                 <!-- END .site-branding -->
 
 
@@ -414,8 +415,7 @@
 
 
                                 <div class="hero-story-cta">
-                                    <a class="yt-video d-inline-flex align-items-center"
-                                        href="">
+                                    <a class="yt-video d-inline-flex align-items-center" href="">
 
                                         <picture>
                                             <img src="assets/images/hero/hero.PNG"
@@ -534,7 +534,8 @@
                                                                     <option value='Windows'>Windows</option>
                                                                     <option value='Roof Rejuvenation'>Roof Rejuvenation
                                                                     </option>
-                                                                </select></div>
+                                                                </select>
+                                                            </div>
                                                         </li>
                                                         <li id="field_1_10"
                                                             class="gfield gfield--type-consent gfield--type-choice gfield--input-type-consent gfield--width-full gfield_contains_required field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible">
@@ -688,12 +689,12 @@
                                                         is_redirect && !is_confirmation;
                                                     var mt = parseInt(jQuery('html').css('margin-top'),
                                                         10) + parseInt(jQuery('body').css(
-                                                        'margin-top'), 10) + 100;
+                                                            'margin-top'), 10) + 100;
                                                     if (is_form) {
                                                         jQuery('#gform_wrapper_1').html(form_content
                                                             .html());
                                                         if (form_content.hasClass(
-                                                                'gform_validation_error')) {
+                                                            'gform_validation_error')) {
                                                             jQuery('#gform_wrapper_1').addClass(
                                                                 'gform_validation_error');
                                                         } else {
@@ -701,8 +702,8 @@
                                                                 'gform_validation_error');
                                                         }
                                                         setTimeout(function () {
-                                                                /* delay the scroll by 50 milliseconds to fix a bug in chrome */
-                                                            },
+                                                            /* delay the scroll by 50 milliseconds to fix a bug in chrome */
+                                                        },
                                                             50);
                                                         if (window['gformInitDatepicker']) {
                                                             gformInitDatepicker();
@@ -732,7 +733,7 @@
                                                             'gform_confirmation_loaded', [1]);
                                                         window['gf_submitting_1'] = false;
                                                         wp.a11y.speak(jQuery(
-                                                                '#gform_confirmation_message_1')
+                                                            '#gform_confirmation_message_1')
                                                             .text());
                                                     } else {
                                                         jQuery('#gform_1').append(contents);
@@ -804,7 +805,7 @@
                                                                 if (mutation.type ===
                                                                     'attributes' &&
                                                                     visibilityTestDiv
-                                                                    .offsetParent !==
+                                                                        .offsetParent !==
                                                                     null) {
                                                                     debouncedTriggerPostRender
                                                                         ();
@@ -949,7 +950,8 @@
                                     <img width="1024" height="684" src="assets/images/hero/hero.PNG"
                                         class="attachment-large size-large" alt="" decoding="async"
                                         srcset="assets/images/hero/hero.PNG, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder-768x513.webp 768w, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder-1536x1025.webp 1536w, https://northfaceconstruction.com/wp-content/uploads/2024/04/roofers-ladder.webp 2048w"
-                                        sizes="(max-width: 1024px) 100vw, 1024px" /> </picture>
+                                        sizes="(max-width: 1024px) 100vw, 1024px" />
+                                </picture>
                             </div>
                         </div>
                     </div>
@@ -1406,46 +1408,20 @@
                 <div class="d-flex row-footer">
                     <div class="footer-location">
                         <a href="/" class="footer-logo-link">
-                            <img class="footer-logo" src="assets/images/header/construct-logo--removebg-preview.png"
-                                alt="">
+                            <img class="footer-logo" src="assets/images/header/construct-logo.png" alt="">
                         </a>
 
                         <div class="footer-contact-links">
-                            <a aria-label="Call us" href="tel:0114 321 2700" target="">
+                            <a aria-label="Call us" href="tel:763-433-2269" target="">
                                 <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
                                     alt="">
-                                0114 321 2700 </a>
+                                (011) 432-12700 </a>
 
-                            <a aria-label="Email us" href="mailto:hello@3pconstruct.co.uk" target="">
+                            <a aria-label="Email us" href="mailto:info@northfaceconstruction.com" target="">
                                 <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-mail-gold.svg"
                                     alt="">
-                                hello@3pconstruct.co.uk </a>
+                                info@northfaceconstruction.com </a>
                         </div>
-
-
-                        <div class="bl-locations d-flex">
-                            <div class="bl-loc-cards">
-                                <h3>3P Construct,</h3>
-                                Amberley Court, 101 Effingham <br>
-                                Street, Rotherham, S65 1BL<br>
-                                <div class="phone-wrap">
-                                    <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
-                                        alt="">
-                                    0114 321 2700 </div>
-
-                            </div>
-                            <div class="bl-loc-cards">
-                                <h3>Working Hours</h3>
-                                Monday – Saturday: 8 AM – 5 PM<br>
-                                Sunday: Closed<br>
-                                <div class="phone-wrap">
-                                    <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
-                                        alt="">
-                                    0114 321 2700 </div>
-
-                            </div>
-                        </div>
-
                     </div>
 
 
@@ -1454,64 +1430,20 @@
                         <div class="col-12 d-none d-md-block">
 
 
-                            <nav aria-label="footer navigation ">
-                                <ul id="menu-footer" class="footer-nav d-flex justify-content-start align-items-start">
-                                    <li id="menu-item-1273"
-                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1273">
-                                        <a href="">Home</a>
-                                        <ul class="sub-menu">
-                                            <li id="menu-item-6444"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6444">
-                                                <a href="https://northfaceconstruction.com/team/">Home</a></li>
-                                            <li id="menu-item-1274"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274">
-                                                <a href="https://northfaceconstruction.com/careers/">About</a></li>
-                                        </ul>
-                                    </li>
-                                    <li id="menu-item-1273"
-                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1273">
-                                        <a href="">Home</a>
-                                        <ul class="sub-menu">
-                                            <li id="menu-item-6444"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6444">
-                                                <a href="https://northfaceconstruction.com/team/">Sectors</a></li>
-                                            <li id="menu-item-1274"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274">
-                                                <a href="https://northfaceconstruction.com/careers/">Projects</a></li>
-                                        </ul>
-                                    </li>
 
-                                    <li id="menu-item-1273"
-                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1273">
-                                        <a href="">Home</a>
-                                        <ul class="sub-menu">
-                                            <li id="menu-item-6444"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6444">
-                                                <a href="">Blog</a></li>
-                                            <li id="menu-item-1274"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274">
-                                                <a href="">Contact</a></li>
-                                        </ul>
-                                    </li>
+                            <div class="bl-locations d-flex">
+                                <div class="bl-loc-cards">
+                                    <h3>3P Construct</h3>
+                                    Amberley Court, 101 Effingham Street,<br>
+                                    Rotherham, S65 1BL<br>
+                                    <div class="phone-wrap">
+                                        <img src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/icon-phone-gold.svg"
+                                            alt="">
+                                        (011) 432-12700
+                                    </div>
 
-                                    <li id="menu-item-1273"
-                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1273">
-                                        <a href="">Home</a>
-                                        <ul class="sub-menu">
-                                            <li id="menu-item-6444"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6444">
-                                                <a href="">Design & turnkey solutions</a></li>
-                                            <!-- <li id="menu-item-1274"
-                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274">
-                                                <a href="">Contact</a></li> -->
-                                        </ul>
-                                    </li>
-
-                                    <li id="menu-item-6446"
-                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6446">
-                                        <a href="">Design & turnkey solutions</a></li>
-                                </ul>
-                            </nav>
+                                </div>
+                            </div>
 
 
                         </div>
@@ -1531,13 +1463,14 @@
                         <div class="footer-icons-wrap">
 
 
-                            <a href="https://www.instagram.com/northface.construction/" target="_blank"><img
+                            <a href="https://www.instagram.com/3pconstruct/" target="_blank"><img
                                     src="https://northfaceconstruction.com/wp-content/uploads/2024/04/footer-social-ig.svg"
-                                    alt="" /></a>
+                                    alt=""></a>
 
-                            <a href="https://www.linkedin.com/company/northfaceconstruction" target="_blank"><img
+                            <a href="https://www.linkedin.com/company/3pconstructlimited/" target="_blank"><img
                                     src="https://northfaceconstruction.com/wp-content/uploads/2024/04/footer-social-li.svg"
-                                    alt="" /></a>
+                                    alt=""></a>
+
 
                         </div>
                     </div>
@@ -1548,17 +1481,18 @@
                 <div class="container">
                     <div class="footer-copy-wrap">
                         <div class="footer-company">
-                            <p>Copyright &copy; &nbsp;2026&nbsp;3P Construction. All Rights Reserved.
+                            <p>Copyright © &nbsp;2026&nbsp;3P Construct. All Rights Reserved.
+                                <a href="/privacy-policy/">Privacy Policy</a>.
+                                <a href="/terms/">Terms of Service</a>.
 
                             </p>
                         </div>
 
                         <div class="footer-seo">
-                            <a rel="nofollow" aria-label="About Hook Agency" target="_blank" href="https://tkdevs.com/"
-                                class="brand-attr">
-                                Site Design by tkdevs<img class="hook-brand"
-                                    src="https://northfaceconstruction.com/wp-content/themes/northface-theme/inc/img/hook-icon-thick-logo-white.svg"
-                                    alt="">
+                            <a rel="nofollow" aria-label="About Hook Agency" target="_blank"
+                                href="https://www.hookagency.com/roofing-marketing/" class="brand-attr">
+                                Site Design &amp; SEO by <img class="hook-brand"
+                                    src="https://tkdevs.com/assets/images/tkdevs-logo.webp" alt="">
                             </a>
                         </div>
                     </div>
